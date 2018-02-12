@@ -1,0 +1,23 @@
+## **MODELLAZIONE BIDET**
+
+Ho iniziato posizionando le tre viste dell'oggetto nello spazio. !https://github.com/saraferrini14/labmod17_ex3/blob/master/img/tutorial/Screenshot%202018-02-08%2011.45.53.png!
+
+Ho creato un cilindro con 18 Sides. L'altezza è l'altezza finale del bidet. !https://github.com/saraferrini14/labmod17_ex3/blob/master/img/tutorial/Screenshot%202018-02-08%2011.50.29.png!
+
+Ho spostato i vertici con Move in modo che seguissero la forma dell'oggetto. !https://github.com/saraferrini14/labmod17_ex3/blob/master/img/tutorial/Screenshot%202018-02-08%2012.20.19.png!
+
+Con Scale ho ristretto il poligono di base e ho aggiunto dei loop per adattare il cilindro al profilo del bidet. !https://github.com/saraferrini14/labmod17_ex3/blob/master/img/tutorial/Screenshot%202018-02-08%2012.23.30.png! !https://github.com/saraferrini14/labmod17_ex3/blob/master/img/tutorial/Screenshot%202018-02-08%2012.40.53.png!
+
+Con Modifier/Edit Poly/Polygon/Inset ho creato un poligono sulla faccia superiore. Ho poi spostato i vertici per adattarli alla forma. !https://github.com/saraferrini14/labmod17_ex3/blob/master/img/tutorial/Screenshot%202018-02-08%2012.43.00.png! !https://github.com/saraferrini14/labmod17_ex3/blob/master/img/tutorial/Screenshot%202018-02-08%2012.48.48.png!
+
+Con Modifier/Edit Poly/Polygon/Bevel ho estruso verso il basso e ristetto il poligono creato. !https://github.com/saraferrini14/labmod17_ex3/blob/master/img/tutorial/Screenshot%202018-02-08%2012.50.56.png! !https://github.com/saraferrini14/labmod17_ex3/blob/master/img/tutorial/Screenshot%202018-02-08%2012.51.22.png!
+
+Con Inset ho creato un poligono interno. Ai vertici di questo ho applicato Modifier/Spherify per far diventare il poligono un "cerchio". !https://github.com/saraferrini14/labmod17_ex3/blob/master/img/tutorial/Screenshot%202018-02-08%2013.01.04.png! !https://github.com/saraferrini14/labmod17_ex3/blob/master/img/tutorial/Screenshot%202018-02-08%2013.06.49.png!
+
+Ho cancellato il poligono e attraverso i comandi Move e Scale + Shift ho creato nuove facce per creare il sifone e la tubatura del bidet. 
+!https://github.com/saraferrini14/labmod17_ex3/blob/master/img/tutorial/Screenshot%202018-02-08%2013.10.21.png! !https://github.com/saraferrini14/labmod17_ex3/blob/master/img/tutorial/Screenshot%202018-02-08%2013.27.46.png! !https://github.com/saraferrini14/labmod17_ex3/blob/master/img/tutorial/Screenshot%202018-02-08%2015.49.35.png! !https://github.com/saraferrini14/labmod17_ex3/blob/master/img/tutorial/Screenshot%202018-02-08%2016.43.08.png!
+
+
+
+
+
